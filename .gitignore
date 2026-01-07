@@ -49,3 +49,6 @@ examples/testapp/out/
 examples/testapp/.next/
 
 /**/tsconfig.tsbuildinfo
+# Ignore environment configuration files
+.env
+.env.local
